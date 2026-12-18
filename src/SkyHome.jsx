@@ -10,9 +10,10 @@ import {preloadStickerArtwork} from './sticker-assets';
 import './sky-home.css';
 
 const intensityAssets=['intensity-one.svg','intensity-two.svg','intensity-three.svg'];
+const setupAssets=import.meta.env.BASE_URL+'sky/setup/';
 
 function SetupChoices({name,title,value,labels,onChange,kind}){
-  return <fieldset className="sky-condition"><legend>{title}</legend><div className="sky-options">{labels.map((label,index)=><label className="sky-option" key={label}><input className="sky-option-input" type="radio" name={name} value={index} aria-label={label} checked={value===index} onChange={()=>onChange(index)}/><span className="sky-option-face"><span className={"sky-option-icons sky-icons-"+kind} aria-hidden="true">{kind==='intensity'?<img src={"/sky/setup/"+intensityAssets[index]} alt="" width={[14,30,49][index]} height="19"/>:Array.from({length:index+1},(_,i)=><img key={i} src="/sky/setup/person.svg" alt="" width="12" height="20"/>)}</span></span></label>)}</div></fieldset>;
+  return <fieldset className="sky-condition"><legend>{title}</legend><div className="sky-options">{labels.map((label,index)=><label className="sky-option" key={label}><input className="sky-option-input" type="radio" name={name} value={index} aria-label={label} checked={value===index} onChange={()=>onChange(index)}/><span className="sky-option-face"><span className={"sky-option-icons sky-icons-"+kind} aria-hidden="true">{kind==='intensity'?<img src={setupAssets+intensityAssets[index]} alt="" width={[14,30,49][index]} height="19"/>:Array.from({length:index+1},(_,i)=><img key={i} src={setupAssets+'person.svg'} alt="" width="12" height="20"/>)}</span></span></label>)}</div></fieldset>;
 }
 
 export default function SkyHome({settings,onSettingChange,onReveal,onStart,card,error,history=[],draftAvailable,onResume,resetKey}){

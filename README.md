@@ -33,7 +33,7 @@
 
 应用可部署到 GitHub Pages 或其他 HTTPS 静态托管服务。构建命令为 npm run build，发布目录为 dist/。必须发布整个构建目录。
 
-GitHub Pages 的仓库子目录部署需要验证资源路径，并配置自动构建和发布。私有仓库能否使用 Pages 取决于 GitHub 账号套餐。
+GitHub Pages 使用 .github/workflows/pages.yml 自动运行测试、构建并发布 dist/。推送 main 分支会自动更新网站；Pages 的发布来源应设为 GitHub Actions。构建会使用仓库对应的子目录资源路径。
 
 ## 验证
 
