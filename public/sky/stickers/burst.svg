@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="194" height="194" viewBox="0 0 194 194" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="&#230;&#183;&#177;&#233;&#157;&#146;&#231;&#136;&#134;&#231;&#130;&#184;&#232;&#189;&#174;&#229;&#187;&#147;" filter="url(#filter0_d_0_38)">
+<use xlink:href="#stroke0_0_38" fill="#3C6E71"/>
+<mask id="stroke1_0_38" maskUnits="userSpaceOnUse" x="7" y="3" width="178" height="178" fill="black">
+<rect fill="white" x="7" y="3" width="178" height="178"/>
+<use xlink:href="#stroke0_0_38"/>
+</mask>
+<path d="M96 10L111.49 34.18L137 20.99L138.33 49.67L167.01 51L153.82 76.51L178 92L153.82 107.49L167.01 133L138.33 134.33L137 163.01L111.49 149.82L96 174L80.51 149.82L55 163.01L53.67 134.33L24.99 133L38.18 107.49L14 92L38.18 76.51L24.99 51L53.67 49.67L55 20.99L80.51 34.18L96 10Z" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFDF7" mask="url(#stroke1_0_38)"/>
+</g>
+<defs>
+<filter id="filter0_d_0_38" x="0" y="0" width="194" height="194" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_38"/>
+<feOffset dx="1" dy="5"/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.207843 0 0 0 0 0.160784 0 0 0 0 0.113725 0 0 0 0.19 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_38"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_38" result="shape"/>
+</filter>
+<path id="stroke0_0_38" d="M96 10L111.49 34.18L137 20.99L138.33 49.67L167.01 51L153.82 76.51L178 92L153.82 107.49L167.01 133L138.33 134.33L137 163.01L111.49 149.82L96 174L80.51 149.82L55 163.01L53.67 134.33L24.99 133L38.18 107.49L14 92L38.18 76.51L24.99 51L53.67 49.67L55 20.99L80.51 34.18L96 10Z"/>
+</defs>
+</svg>

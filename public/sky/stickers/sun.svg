@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="173" height="173" viewBox="0 0 173 173" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="04 &#194;&#183; Sunny face">
+<g id="&#233;&#135;&#145;&#233;&#187;&#132;&#229;&#156;&#134;&#229;&#189;&#162;&#229;&#186;&#149;" filter="url(#filter0_d_0_29)">
+<circle cx="85.5" cy="81.5" r="75" fill="#F0D36D" stroke-width="7" stroke="#FFFDF7"/>
+</g>
+<ellipse id="&#229;&#183;&#166;&#231;&#156;&#188;" cx="62.5" cy="64" rx="5.5" ry="10" fill="#201E1A"/>
+<ellipse id="&#229;&#143;&#179;&#231;&#156;&#188;" cx="106.5" cy="64" rx="5.5" ry="10" fill="#201E1A"/>
+<path id="&#231;&#172;&#145;&#229;&#188;&#167;" d="M53 88C69 116 100 118 117 88" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="#201E1A"/>
+<path id="&#229;&#143;&#179;&#228;&#190;&#167;&#233;&#151;&#170;&#229;&#133;&#137;" d="M132.5 44C133.3 48.2 135.8 50.7 140 51.5C135.8 52.3 133.3 54.8 132.5 59C131.7 54.8 129.2 52.3 125 51.5C129.2 50.7 131.7 48.2 132.5 44Z" fill="#201E1A"/>
+</g>
+<defs>
+<filter id="filter0_d_0_29" x="0" y="0" width="173" height="173" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_29"/>
+<feOffset dx="1" dy="5"/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.207843 0 0 0 0 0.160784 0 0 0 0 0.113725 0 0 0 0.19 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_29"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_29" result="shape"/>
+</filter>
+</defs>
+</svg>

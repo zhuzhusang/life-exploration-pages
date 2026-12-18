@@ -1,0 +1,73 @@
+.machine-content{max-width:460px!important;padding:15px 24px 45px!important}
+.machine-home{--hotel-pink:oklch(.79 .062 15);--hotel-rose:oklch(.67 .086 15);--hotel-wine:oklch(.37 .082 15);--hotel-wine-light:oklch(.47 .10 15);--hotel-cream:oklch(.955 .027 85);--hotel-brass:oklch(.67 .067 75);--hotel-ink:oklch(.3 .032 20);color:var(--hotel-ink);max-width:366px;margin:0 auto}
+.app-shell[data-machine=true]{background:oklch(.935 .035 15);min-height:100dvh}
+.app-shell[data-machine=true] .wheel-topbar{padding-top:24px}
+.app-shell[data-machine=true] .wheel-wordmark{color:oklch(.4 .055 15);font-family:'Baskerville','Songti SC',serif;letter-spacing:.03em}
+.app-shell[data-machine=true] .wheel-wordmark>svg,.app-shell[data-machine=true] .card-pack-button{color:oklch(.4 .07 15)}
+.app-shell[data-machine=true] .card-pack-count{background:oklch(.4 .09 15)}
+.hotel-page-heading{text-align:center;padding:13px 48px 27px 0}
+.hotel-page-heading>span{font-family:'Baskerville','Times New Roman',serif;font-size:11px;font-weight:600;letter-spacing:.12em;color:oklch(.42 .057 15)}
+.hotel-page-heading h1{font-family:'Songti SC','STSong',serif;font-weight:700;font-size:26px;line-height:1.5;letter-spacing:.045em;margin:9px 0 12px;color:var(--hotel-wine)}
+.hotel-heading-rule{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--hotel-brass);font-size:11px}
+.hotel-heading-rule i{width:34px;height:1px;background:var(--hotel-brass);opacity:.55}
+.hotel-device{position:relative;width:100%;padding-right:48px;margin:0 auto;isolation:isolate}
+.hotel-cabinet{position:relative;background:var(--hotel-wine-light);padding:16px;border-radius:14px 14px 4px 4px;box-shadow:inset 0 0 0 1.5px oklch(.75 .067 75),-3px 7px 13px oklch(.35 .07 15 / .1);z-index:2}
+.hotel-face{padding:16px 12px 14px;background:linear-gradient(135deg,oklch(.963 .025 85),oklch(.928 .028 85));border-radius:7px;box-shadow:inset 0 0 0 1px oklch(.83 .032 75),inset 0 2px 2px oklch(1 0 0 / .25)}
+.hotel-lights{position:absolute;display:flex;justify-content:space-between;align-items:center;pointer-events:none;z-index:3}
+.hotel-lights i{display:block;width:5px;height:5px;flex-shrink:0;border-radius:50%;background:oklch(.9 .071 87);box-shadow:0 0 2px oklch(.91 .05 85 / .35)}
+.lights-top,.lights-bottom{left:9px;right:9px;height:6px}.lights-top{top:5px}.lights-bottom{bottom:5px}
+.lights-left,.lights-right{top:16px;bottom:16px;width:6px;flex-direction:column}.lights-left{left:5px}.lights-right{right:5px}
+.machine-nameplate{max-width:157px;min-height:31px;margin:0 auto 17px;display:grid;place-items:center;background:linear-gradient(135deg,oklch(.52 .105 15),oklch(.41 .087 15));border-radius:5px;box-shadow:inset 0 1px 0 oklch(.76 .065 15 / .5),0 1px 0 oklch(.7 .052 75);color:var(--hotel-cream)}
+.machine-nameplate>span{font-family:'Songti SC','STSong',serif;font-size:15px;font-weight:700;letter-spacing:.2em;margin-left:.2em}
+.reel-labels{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;font-size:9px;letter-spacing:.05em;color:oklch(.42 .04 20);margin-bottom:6px}
+.hotel-reel-window{display:flex;height:90px;position:relative;overflow:hidden;padding:4px;background:var(--hotel-wine);border-radius:7px;box-shadow:0 0 0 2px var(--hotel-brass),inset 0 2px 3px oklch(.2 .04 15 / .25)}
+.hotel-reel{flex:1;min-width:0;height:82px;overflow:hidden;position:relative;background:oklch(.97 .012 85)}
+.hotel-reel+.hotel-reel{border-left:2px solid var(--hotel-wine)}
+.hotel-reel-strip{transform:translateY(calc(var(--end)*-82px));will-change:transform}
+.hotel-reel-strip>span{height:82px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Baskerville','Songti SC','STSong',serif;font-weight:700;line-height:1.15;color:oklch(.3 .025 20);padding:0 2px}
+.number-value{font-size:36px}.placeholder-value{font-size:32px}.word-value{font-size:20px}.hotel-reel-strip>.long-value{font-size:17px}.number-value.long-value{font-size:27px}
+.hotel-reel-strip>.word-value:has(br){display:block;padding-top:20px}
+.reel-shade{position:absolute;inset:4px;border-radius:3px;background:linear-gradient(to bottom,oklch(.33 .02 20 / .12),transparent 28%,oklch(1 0 0 / .14) 51%,transparent 72%,oklch(.33 .02 20 / .12));pointer-events:none}
+.machine-ornament{display:flex;justify-content:center;align-items:center;gap:9px;height:39px;color:var(--hotel-wine);font-family:'Baskerville',serif;font-size:13px}
+.machine-ornament i{width:32px;height:1px;background:var(--hotel-brass);opacity:.4}.machine-ornament>span:nth-of-type(2){font-size:18px;color:var(--hotel-brass)}
+.machine-controls{border-top:1px solid oklch(.78 .04 75 / .5);border-bottom:1px solid oklch(.78 .04 75 / .5);padding:5px 0}
+.machine-control-row{display:flex;align-items:center;gap:11px;min-height:53px}
+.machine-control-row>label{font-family:'Songti SC','STSong',serif;font-size:12px;font-weight:600;letter-spacing:.04em;width:40px;flex-shrink:0;text-align:center;color:var(--hotel-wine)}
+.hotel-slider{position:relative;flex:1;min-width:0;height:32px;background:oklch(.902 .034 75);border-radius:100px;box-shadow:inset 0 1px 3px oklch(.43 .045 65 / .15)}
+.hotel-slider:before{content:'';position:absolute;left:0;top:0;height:100%;width:var(--fill);border-radius:inherit;background:oklch(.835 .065 25 / .65);pointer-events:none}
+.hotel-slider-stations{position:absolute;inset:0;pointer-events:none;color:oklch(.5 .065 60);display:flex;align-items:center;justify-content:space-between;padding:0 11px}
+.brass-muscles{display:flex;align-items:center;gap:0}
+.brass-muscles>svg{width:13px;height:17px}
+.people-stations{font-family:'Songti SC','STSong',serif;font-size:11px;color:var(--hotel-wine);padding:0 12px}
+.hotel-slider input{appearance:none;-webkit-appearance:none;position:absolute;left:0;top:-6px;width:100%;height:44px;margin:0;background:transparent;cursor:pointer;border-radius:100px}
+.hotel-slider input::-webkit-slider-runnable-track{height:32px;background:transparent;border-radius:100px}
+.hotel-slider input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:43px;height:32px;border-radius:100px;background:oklch(.985 .015 85 / .25);box-shadow:inset 0 0 0 1.3px var(--hotel-wine),0 1px 2px oklch(.3 .03 20 / .08)}
+.hotel-slider input::-moz-range-track{height:32px;background:transparent}.hotel-slider input::-moz-range-thumb{width:41px;height:30px;border-radius:100px;border:1.3px solid var(--hotel-wine);background:oklch(.985 .015 85 / .25)}
+.hotel-slider input:focus-visible{outline:2px solid var(--hotel-wine);outline-offset:4px}.hotel-slider input:disabled{opacity:.6;cursor:wait}
+.machine-instructions{font-size:9px;text-align:center;line-height:1.7;letter-spacing:.03em;margin-top:12px;color:oklch(.46 .045 40)}
+.hotel-plinth{position:relative;min-height:70px;padding:17px 8px 14px;background:linear-gradient(135deg,oklch(.74 .067 15),oklch(.67 .08 15));text-align:center;border-radius:5px 5px 13px 13px;box-shadow:inset 0 2px 0 oklch(.81 .055 15),inset 0 -4px 0 oklch(.59 .07 15 / .4),-3px 8px 12px oklch(.36 .055 15 / .09);color:var(--hotel-wine);z-index:3}
+.hotel-plinth>span{display:block;font-family:'Baskerville','Times New Roman',serif;font-size:13px;font-weight:700;letter-spacing:.065em}.hotel-plinth>small{display:block;font-size:9px;letter-spacing:.12em;margin-top:7px}
+.hotel-feet{display:flex;justify-content:space-between;padding:0 27px}.hotel-feet i{height:8px;width:31px;background:oklch(.56 .045 65);border-radius:0 0 3px 3px;box-shadow:-2px 4px 7px oklch(.3 .04 20 / .1)}
+.hotel-lever{position:absolute;right:-9px;top:83px;padding:0;width:75px;height:150px;border-radius:18px;background:none;color:var(--hotel-wine);z-index:1;cursor:pointer;touch-action:none}
+.hotel-lever>svg{overflow:visible;filter:drop-shadow(-2px 3px 2px oklch(.34 .05 15 / .12))}.hotel-lever:disabled{opacity:1;cursor:wait}.hotel-lever:focus-visible{outline:2px solid var(--hotel-wine);outline-offset:0}
+.lever-arm{transform-origin:35px 115px}
+.machine-home[data-state=rolling] .lever-arm{animation:hotel-lever-pull 500ms ease-in-out}
+.machine-home[data-state=rolling] .hotel-reel-strip{animation:hotel-reel-spin var(--duration) cubic-bezier(.12,.63,.13,1) var(--delay) both}
+.machine-home[data-state=rolling] .hotel-lights i:nth-child(odd){animation:hotel-bulb 950ms ease-in-out infinite alternate}
+.machine-status{text-align:center;font-family:'Songti SC','STSong',serif;font-size:12px;line-height:1.8;color:oklch(.43 .045 20);margin:24px 48px 0 0;min-height:23px}
+.machine-resume{margin-top:24px;padding:9px 12px;background:oklch(.96 .02 85);border-radius:9px;display:flex;align-items:center;gap:12px;justify-content:space-between;font-size:11px;line-height:1.8;color:var(--hotel-wine)}.machine-resume button{min-height:44px;white-space:nowrap;color:var(--hotel-wine)}
+.machine-home .home-card-dialog{--home-accent:var(--hotel-wine-light);--home-accent-hover:var(--hotel-wine)}
+.machine-home .home-card-dialog .material-card{--card-base:oklch(.962 .022 85);--card-edge:oklch(.85 .026 75);color:var(--hotel-ink)}
+.machine-home .material-card[data-tone=aqua]{--card-base:oklch(.934 .028 164);--card-edge:oklch(.8 .032 164)}
+.machine-home .material-card[data-tone=lime]{--card-base:oklch(.95 .04 136);--card-edge:oklch(.82 .035 136)}
+.machine-home .material-card[data-tone=peach]{--card-base:oklch(.92 .042 20);--card-edge:oklch(.79 .04 20)}
+.machine-home .material-card[data-tone=yellow]{--card-base:oklch(.949 .054 87);--card-edge:oklch(.8 .05 87)}
+.machine-home .home-card-dialog .material-card h2{font-family:'Songti SC','STSong',serif;font-weight:700;color:var(--hotel-wine)}
+.machine-home .draw-dialog-head>span,.machine-home .draw-dialog-head .icon-button{background:var(--hotel-cream);color:var(--hotel-wine)}
+.machine-home .draw-dialog-actions>.text-button{background:var(--hotel-cream);color:var(--hotel-wine)}
+.machine-home .material-sticker{filter:saturate(.7)}
+@keyframes hotel-reel-spin{from{transform:translateY(0)}to{transform:translateY(calc(var(--end)*-82px))}}
+@keyframes hotel-lever-pull{0%,100%{transform:rotate(0)}45%{transform:rotate(12deg)}}
+@keyframes hotel-bulb{from{opacity:.75}to{opacity:1}}
+@media(max-width:360px){.machine-content{padding-left:18px!important;padding-right:18px!important}.hotel-device{padding-right:42px}.hotel-cabinet{padding:14px}.hotel-face{padding:14px 9px 12px}.machine-nameplate{max-width:141px}.machine-control-row{gap:6px}.machine-control-row>label{width:34px;font-size:11px}.brass-muscles>svg{width:11px}.hotel-slider-stations{padding:0 8px}.people-stations{font-size:10px}.hotel-lever{right:-15px}.number-value{font-size:31px}.word-value{font-size:18px}.hotel-page-heading{padding-right:42px}.hotel-page-heading h1{font-size:24px}.hotel-plinth>span{font-size:11px}.machine-status{margin-right:42px}}
+@media(prefers-reduced-motion:reduce){.machine-home *{animation:none!important;transition:none!important}}

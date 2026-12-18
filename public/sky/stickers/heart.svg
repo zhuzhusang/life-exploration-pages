@@ -1,0 +1,57 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="180" height="156" viewBox="0 0 180 156" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="12 &#194;&#183; Pixel heart">
+<g id="&#233;&#149;&#173;&#229;&#176;&#132;&#230;&#184;&#144;&#229;&#143;&#152; &#194;&#183; &#229;&#131;&#143;&#231;&#180;&#160;&#229;&#191;&#131;" filter="url(#filter0_d_0_4)">
+<use xlink:href="#stroke0_0_4" fill="url(#paint0_linear_0_4)"/>
+<use xlink:href="#stroke0_0_4" fill="url(#paint1_linear_0_4)"/>
+<mask id="stroke1_0_4" maskUnits="userSpaceOnUse" x="7" y="3" width="164" height="140" fill="black">
+<rect fill="white" x="7" y="3" width="164" height="140"/>
+<path d="M14 28H32V10H68V28H86V46H92V28H110V10H146V28H164V82H146V100H128V118H110V136H68V118H50V100H32V82H14V28Z"/>
+</mask>
+<path d="M14 28H32V10H68V28H86V46H92V28H110V10H146V28H164V82H146V100H128V118H110V136H68V118H50V100H32V82H14V28Z" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_4)" mask="url(#stroke1_0_4)"/>
+</g>
+<path id="&#229;&#141;&#129;&#229;&#173;&#151;&#229;&#143;&#141;&#229;&#133;&#137;" d="M89 54C90.8133 63.52 96.48 69.1867 106 71C96.48 72.8133 90.8133 78.48 89 88C87.1867 78.48 81.52 72.8133 72 71C81.52 69.1867 87.1867 63.52 89 54Z" fill="#FFFDF7" stroke-linecap="round" stroke-linejoin="round" stroke="#397555"/>
+<rect id="&#229;&#131;&#143;&#231;&#180;&#160;&#233;&#171;&#152;&#229;&#133;&#137; 1" x="37" y="30" width="11" height="11" rx="1" fill="#FFFDF7"/>
+<rect id="&#229;&#131;&#143;&#231;&#180;&#160;&#233;&#171;&#152;&#229;&#133;&#137; 2" x="48" y="42" width="7" height="7" rx="1" fill="#FFFDF7"/>
+<rect id="&#229;&#131;&#143;&#231;&#180;&#160;&#233;&#171;&#152;&#229;&#133;&#137; 3" x="128" y="37" width="8" height="8" rx="1" fill="#F5F8D9"/>
+</g>
+<defs>
+<filter id="filter0_d_0_4" x="0" y="0" width="180" height="156" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_4"/>
+<feOffset dx="1" dy="5"/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.133333 0 0 0 0 0.247059 0 0 0 0 0.2 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="28.3237" y1="110.03" x2="134.387" y2="18.2929" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A1B4D4"/>
+<stop offset="0.17" stop-color="#D6C6EB"/>
+<stop offset="0.31" stop-color="#FBFBEE"/>
+<stop offset="0.45" stop-color="#ADE6C9"/>
+<stop offset="0.57" stop-color="#F4FFDB"/>
+<stop offset="0.66" stop-color="#F7E0BC"/>
+<stop offset="0.78" stop-color="#EAD0ED"/>
+<stop offset="0.91" stop-color="#B8DBEE"/>
+<stop offset="1" stop-color="#D9F0DE"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_4" x1="14.7299" y1="81.7679" x2="162.079" y2="57.1148" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="0.36" stop-color="white" stop-opacity="0"/>
+<stop offset="0.43" stop-color="white" stop-opacity="0.57"/>
+<stop offset="0.47" stop-color="white" stop-opacity="0"/>
+<stop offset="0.62" stop-color="white" stop-opacity="0"/>
+<stop offset="0.68" stop-color="white" stop-opacity="0.45"/>
+<stop offset="0.73" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_4" x1="53.7896" y1="128.626" x2="106.926" y2="9.65465" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFDF7"/>
+<stop offset="0.46" stop-color="#D0DBE2"/>
+<stop offset="0.64" stop-color="#FFFDF7"/>
+<stop offset="1" stop-color="#F2F9E8"/>
+</linearGradient>
+<path id="stroke0_0_4" d="M14 28H32V10H68V28H86V46H92V28H110V10H146V28H164V82H146V100H128V118H110V136H68V118H50V100H32V82H14V28Z"/>
+</defs>
+</svg>
