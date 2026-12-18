@@ -43,15 +43,5 @@ GitHub Pages 的仓库子目录部署需要验证资源路径，并配置自动�
 
 Playwright 优先使用 macOS 上已安装的 Google Chrome。其他环境可以运行 npx playwright install chromium，或设置 PLAYWRIGHT_CHROME_PATH。
 
-## 项目目录
 
-- src/：页面、抽卡、动画和本机存储逻辑。
-- public/：运行素材、字体及许可证、图标、Manifest 和 Service Worker。
-- tests/、e2e/：单元测试和浏览器测试。
-- scripts/：活动表同步和项目素材生成工具。
-- CARD-CANDIDATES.md：活动内容来源。
-- PRODUCT.md、DESIGN.md：产品和界面说明。
 
-旧版应用界面保留在 /?layout=machine、/?layout=wheel 和 /home-concepts.html。
-
-Blender 模型、设计过程截图和独立调色工具不属于发布仓库，通过 .gitignore 排除。
